@@ -1,0 +1,31 @@
+:root {
+  --sl-color-accent: var(--sl-color-white);
+  --sl-color-accent-high: var(--sl-color-white);
+  --sl-color-accent-low: var(--sl-color-black);
+  --sl-color-bg-nav: var(--sl-color-bg);
+  --sl-color-bg-sidebar: var(--sl-color-bg);
+}
+
+:root[data-theme='dark'] .site-title img {
+  filter: invert(1);
+}
+
+:is(h1, h2, h3) {
+  font-family: Baskerville, 'Times New Roman', serif;
+  font-weight: 400;
+  letter-spacing: -0.035em;
+}
+
+.hero {
+  background-color: var(--sl-color-bg);
+}
+
+.hero img {
+  filter: contrast(1.1);
+  mix-blend-mode: multiply;
+}
+
+:root[data-theme='dark'] .hero img {
+  filter: contrast(1.1) invert(1);
+  mix-blend-mode: screen;
+}
