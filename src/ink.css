@@ -16,16 +16,11 @@
   letter-spacing: -0.035em;
 }
 
-.hero {
-  background-color: var(--sl-color-bg);
-}
-
 .hero img {
-  filter: contrast(1.1);
-  mix-blend-mode: multiply;
+  /* Invert the engraving so the white paper becomes zero opacity. */
+  filter: contrast(1.1) invert(1) url(#ink-alpha);
 }
 
 :root[data-theme='dark'] .hero img {
-  filter: contrast(1.1) invert(1);
-  mix-blend-mode: screen;
+  filter: contrast(1.1) invert(1) url(#ink-alpha) invert(1);
 }
