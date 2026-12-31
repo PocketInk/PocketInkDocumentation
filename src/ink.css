@@ -10,6 +10,21 @@
   filter: invert(1);
 }
 
+@media screen and (width < 50rem) {
+  .header .title-wrapper {
+    margin-inline-end: auto;
+  }
+
+  .header .right-group {
+    display: flex;
+  }
+
+  .header .social-icons:empty,
+  .mobile-preferences {
+    display: none;
+  }
+}
+
 :is(h1, h2, h3) {
   font-family: Baskerville, 'Times New Roman', serif;
   font-weight: 400;
