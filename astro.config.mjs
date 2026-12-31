@@ -10,6 +10,7 @@ export default defineConfig({
     starlight({
       title: 'PocketInk Docs',
       logo: { src: './src/assets/pocketink-wordmark.svg', replacesTitle: true },
+      routeMiddleware: './src/routeData.ts',
       customCss: ['./src/ink.css'],
       sidebar: [
         { label: 'Getting started', slug: '' },
